@@ -1,6 +1,9 @@
+## Repository Goals
+This project helps beginners understand how version control works using Git and GitHub.
+
 # Study Notes Hub
 
-**Author:** Hirwa Nkusi
+**Author:** Hirwa Nkusi Samuel gift
 
 ## Description
 This repository contains beginner study notes for version control practice using Git and GitHub.
